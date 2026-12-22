@@ -1,12 +1,18 @@
-\<!-- PROFILE HEADER -->
+<h1 align="center">Hi there, I'm Diya Deepak Rajguru 👋</h1>
 
-\<h1 align="center">Hi there, I'm Diya Deepak Rajguru 👋\</h1>
+<h3 align="center">Junior Software & Web Developer | Software Development Graduate</h3>
 
-\<h3 align="center">Junior Software & Web Developer | Software Development Graduate\</h3>
+<p align="center">
+  Building responsive websites and database-driven applications.
+  <br>
+  📍 Navi Mumbai, India
+</p>
 
-\<p align="center">   Building responsive websites and database-driven applications.   \<br/>   📍 Navi Mumbai, India \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=B983FF&center=true&vCenter=true&width=550&lines=Junior+Software+%26+Web+Developer;PHP+%7C+Laravel+%7C+MySQL;Frontend+%26+Backend+Development;Always+Learning+and+Growing" alt="Typing SVG">
+</p>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=B983FF&center=true&vCenter=true&width=550&lines=Junior+Software+%26+Web+Developer;PHP+%7C+Laravel+%7C+MySQL;Frontend+%26+Backend+Development;Always+Learning+and+Growing](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=18\&pause=1000\&color=B983FF\&center=true\&vCenter=true\&width=550\&lines=Junior+Software+%26+Web+Developer;PHP+%7C+Laravel+%7C+MySQL;Frontend+%26+Backend+Development;Always+Learning+and+Growing)" alt="Typing SVG" /> \</p>
+---
 
 ---
 
