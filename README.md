@@ -1,3 +1,4 @@
+
 <h1 align="center">Hi there, I'm Diya Deepak Rajguru 👋</h1>
 
 <h3 align="center">Junior Software & Web Developer | Software Development Graduate</h3>
@@ -11,8 +12,6 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=B983FF&center=true&vCenter=true&width=550&lines=Junior+Software+%26+Web+Developer;PHP+%7C+Laravel+%7C+MySQL;Frontend+%26+Backend+Development;Always+Learning+and+Growing" alt="Typing SVG">
 </p>
-
----
 
 ---
 
@@ -32,29 +31,40 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
 
 ### Programming Languages
 
-<p>   <img src="[https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white)"/>   <img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)"/>   <img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>   <img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/> </p>
+<p>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+</p>
 
 ### Frontend Development
 
 <p>
-&#x20; <img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)"/>
-&#x20; <img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)"/>
-&#x20; <img src="[https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)"/>
-\</p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
+</p>
 
 ### Backend & Database
 
 <p>
-&#x20; <img src="[https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge\&logo=laravel\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/MVC-6C3483?style=for-the-badge](https://img.shields.io/badge/MVC-6C3483?style=for-the-badge)"/>
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
 </p>
 
-### Tools & Other Skills
+### Tools
 
-<p>   <img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>   <img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   <img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)"/>   <img src="[https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge\&logo=androidstudio\&logoColor=white)"/> </p>
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
+  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio">
+</p>
 
+**Other Skills:**
 - Responsive Web Design
+- MVC Architecture
 - CRUD Operations
 - On-Page SEO
 - Website Optimization
@@ -89,25 +99,58 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
 
 ## 🚀 Featured Projects
 
-| Project                         | Technologies                | Description                                                   |
-| ------------------------------- | --------------------------- | ------------------------------------------------------------- |
-| 🏋️ Gym Management System       | Laravel, PHP, MySQL         | Memberships, members, trainers, bookings and payments.        |
-| 📝 CRUD Registration System     | PHP, MySQL, JavaScript      | Registration with CRUD, restore and validation functionality. |
-| 🛒 E-Commerce Website           | HTML, CSS, JavaScript, Vite | Product listings, category filtering and shopping cart.       |
-| 🍽️ Restaurant POS Landing Page | Bootstrap, PHP, API         | Responsive landing page with demo and inquiry submissions.    |
-| 📱 Photo Gallery App            | Java, Android Studio        | Android application for managing photos and albums.           |
+### 🏋️ Gym Management System
+
+**Technologies:** Laravel, PHP, MySQL, HTML, CSS, JavaScript
+
+- Developed a system to manage memberships, members, trainers, bookings and payments.
+- Built dependent AJAX-driven forms.
+- Implemented login functionality and an admin dashboard using Blade templates.
+
+### 📝 CRUD Registration System
+
+**Technologies:** HTML, CSS, JavaScript, PHP, MySQL
+
+- Built a registration system with Create, Read, Update, Delete and Restore functionality.
+- Integrated MySQL for data storage and retrieval.
+- Implemented client-side validation.
+
+### 🛒 E-Commerce Website
+
+**Technologies:** HTML, CSS, JavaScript, Vite
+
+- Developed a responsive e-commerce website.
+- Implemented product listings, category filtering and shopping cart functionality.
+
+### 🍽️ Restaurant POS Landing Page
+
+**Technologies:** HTML, CSS, JavaScript, Bootstrap, PHP, API
+
+- Developed a responsive restaurant POS landing page.
+- Integrated APIs for customer demo and inquiry submissions.
+- Added testimonials, FAQ and contact sections.
+
+### 📱 Photo Gallery App
+
+**Technologies:** Java, Android Studio
+
+- Built an Android application to organize photos into albums.
+- Implemented basic file handling and UI components.
 
 ---
 
 ## 🎓 Education
 
 **Bachelor's Degree in Software Development**
+
 Tata Institute of Social Sciences (TISS), Deonar | 2023 – 2025
 
 **Higher Secondary Certificate (HSC)**
+
 Mahatma Junior College, New Panvel | 2021 – 2022
 
 **Secondary School Certificate (SSC)**
+
 St. Joseph's High School, New Panvel | 2020
 
 ---
@@ -115,12 +158,12 @@ St. Joseph's High School, New Panvel | 2020
 ## 📊 GitHub Statistics
 
 <p align="center">
-&#x20; <img src="[https://github-readme-stats.vercel.app/api?username=diyar-rajguru&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=diyar-rajguru\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>
-&#x20; <img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=diyar-rajguru&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=diyar-rajguru\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=diyar-rajguru&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=diyar-rajguru&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages">
 </p>
 
 <p align="center">
-&#x20; <img src="[https://streak-stats.demolab.com?user=diyar-rajguru&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=diyar-rajguru\&theme=tokyonight\&hide_border=true)" />
+  <img src="https://streak-stats.demolab.com?user=diyar-rajguru&theme=tokyonight&hide_border=true" alt="GitHub Streak">
 </p>
 
 ---
@@ -128,16 +171,16 @@ St. Joseph's High School, New Panvel | 2020
 ## 🤝 Let's Connect
 
 <p align="center">
-&#x20; \<a href="mailto\:diyarajguru6\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/diyar-rajguru](https://github.com/diyar-rajguru)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-&#x20; \</a>
+  <a href="mailto:diyarajguru6@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  <a href="https://github.com/diyar-rajguru">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
 </p>
 
 ---
 
 <p align="center">
-&#x20; ✨ Learning, building and improving one project at a time.
+  ✨ Learning, building and improving one project at a time.
 </p>
