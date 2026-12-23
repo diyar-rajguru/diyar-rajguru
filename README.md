@@ -1,101 +1,87 @@
 
 <div align="center">
 
-# DIYA DEEPAK RAJGURU
+# <span style="color:#B983FF;">DIYA</span> DEEPAK RAJGURU 💻
 
 ### Junior Software & Web Developer | Software Development Graduate
 
-📍 Navi Mumbai, India &nbsp; | &nbsp; 📞 8356946844
+Navi Mumbai, India · 8356946844 · diyarajguru6@gmail.com
 
-<a href="mailto:diyarajguru6@gmail.com">diyarajguru6@gmail.com</a>
-
-<a href="https://github.com/diyar-rajguru">
-  <img src="https://img.shields.io/badge/GitHub-diyar--rajguru-181717?style=flat-square&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/diyarajguru">
-  <img src="https://img.shields.io/badge/LinkedIn-diyarajguru-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-</a>
+**GitHub:** diyar-rajguru · **LinkedIn:** diyarajguru
 
 </div>
 
 ---
 
-<h2 align="center">PROFESSIONAL SUMMARY</h2>
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h2>✦ PROFESSIONAL SUMMARY</h2>
 
 Software Development graduate with hands-on experience in frontend and backend development through internship assignments and personal projects. Skilled in PHP, Laravel, MySQL, JavaScript, HTML5, and CSS3, with knowledge of MVC architecture and database-driven applications. Seeking a full-time opportunity to apply my technical and design skills to build scalable, user-friendly web applications, contribute to business growth, and continue advancing professionally.
 
----
+</td>
+<td width="50%" valign="top">
 
-<h2 align="center">TECHNICAL SKILLS</h2>
+<h2>🛠️ TECHNICAL SKILLS</h2>
 
 **Programming Languages**
 
-<p>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java_Learning-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-</p>
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java%20(Learning)-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 **Frontend**
 
-<p>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-<img src="https://img.shields.io/badge/Responsive_Web_Design-0D9488?style=for-the-badge"/>
-</p>
+HTML5, CSS3, Bootstrap, Responsive Web Design
 
 **Backend**
 
-<p>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
-<img src="https://img.shields.io/badge/MVC_Architecture-333333?style=for-the-badge"/>
-</p>
+PHP, Laravel, MVC Architecture
 
 **SEO**
 
-<p>
-<img src="https://img.shields.io/badge/On--Page_SEO-4285F4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Website_Optimization-0F9D58?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Google_Search_Console-458CF5?style=for-the-badge&logo=google&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google_Keyword_Planner-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-</p>
+On-Page SEO, Website Optimization, Google Search Console, Google Keyword Planner
 
 **Database**
 
-<p>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/CRUD_Operations-555555?style=for-the-badge"/>
-</p>
+MySQL, CRUD Operations
 
 **Tools**
 
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git_Bash-333333?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white"/>
-</p>
+Git, GitHub, Git Bash, VS Code, Android Studio
+
+</td>
+</tr>
+</table>
 
 ---
 
-<h2 align="center">PROFESSIONAL EXPERIENCE</h2>
+<h2 align="center">💼 PROFESSIONAL EXPERIENCE</h2>
+
+<table>
+<tr>
+<td>
 
 ### Jr. Web Designer | Mesotek Technologies Private Limited
 
-*Vashi, Navi Mumbai | October 2026 – November 2026*
+📍 Vashi, Navi Mumbai | **October 2026 – November 2026**
 
 - Worked on live client projects in web design, frontend development, and SEO using HTML, CSS, and JavaScript.
 - Built and maintained responsive web pages optimized for desktop, tablet, and mobile devices.
 - Applied on-page SEO improvements to support search visibility and website performance.
 
+</td>
+</tr>
+<tr>
+<td>
+
 ### Jr. Programmer (Intern) | Extraaaz Solutions Pvt. Ltd.
 
-*Ghansoli, Navi Mumbai | May 2026 – October 2026*
+📍 Ghansoli, Navi Mumbai | **May 2026 – October 2026**
 
 - Worked on frontend and backend development tasks using PHP, Laravel, HTML, CSS, and JavaScript.
 - Company Project – Internal CRM System: Contributed to development and maintenance, working on database-driven modules and application functionality.
@@ -103,88 +89,134 @@ Software Development graduate with hands-on experience in frontend and backend d
 - Performed debugging, troubleshooting, and manual functional testing to identify and resolve application issues.
 - Used Git, Git Bash, and GitHub for version control, code collaboration, and repository management.
 
+</td>
+</tr>
+</table>
+
 ---
 
-<h2 align="center">PERSONAL PROJECTS</h2>
+<h2 align="center">🚀 PERSONAL PROJECTS</h2>
 
-### 01. Gym Management System
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Laravel | PHP | MySQL | HTML | CSS | JavaScript**
+### 🏋️ Gym Management System
+
+**Laravel, PHP, MySQL, HTML, CSS, JavaScript**
 
 - Developed a system to manage memberships, members, trainers, bookings, and payments using Laravel MVC architecture.
 - Built dependent, AJAX-driven forms to dynamically manage memberships, trainers, and time slots.
 - Designed a secure login system and an interactive admin dashboard using Blade templates.
 
-### 02. CRUD Registration System
+</td>
+<td width="50%" valign="top">
 
-**HTML | CSS | JavaScript | PHP | MySQL**
+### 📋 CRUD Registration System
+
+**HTML, CSS, JavaScript, PHP, MySQL**
 
 - Built a user registration system with Create, Read, Update, Delete, and Restore functionality.
 - Integrated a MySQL database for reliable data storage and retrieval.
 - Implemented client-side validation and interactive JavaScript features to improve user experience.
 
-### 03. E-Commerce Website
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**HTML | CSS | JavaScript | Vite**
+### 🛒 E-Commerce Website
+
+**HTML, CSS, JavaScript, Vite**
 
 - Developed a responsive e-commerce web application with product listing and category filtering.
 - Implemented shopping cart functionality using JavaScript.
 - Optimized the layout for mobile and desktop devices.
 
-### 04. Restaurant POS Landing Page
+</td>
+<td width="50%" valign="top">
 
-**HTML | CSS | JavaScript | Bootstrap | PHP | API**
+### 🍽️ Restaurant POS Landing Page
+
+**HTML, CSS, JavaScript, Bootstrap, PHP, API**
 
 - Developed a landing page for a restaurant POS system, integrating APIs to submit and store customer demo and inquiry data.
 - Built interactive features, testimonials, FAQ, and contact sections using Bootstrap and JavaScript.
 - Implemented client-side form validation to reduce user input errors.
 
-### 05. Photo Gallery App (Android)
+</td>
+</tr>
+<tr>
+<td colspan="2">
 
-**Java | Android Studio**
+### 📱 Photo Gallery App (Android)
+
+**Java, Android Studio**
 
 - Built an Android application to organize and manage photos in albums with an interactive UI.
 - Implemented basic file handling and core UI components.
 
----
-
-<h2 align="center">EDUCATION</h2>
-
-### Bachelor's Degree in Software Development | 2023 – 2025
-
-*Tata Institute of Social Sciences (TISS), Deonar*
-
-### Higher Secondary Certificate (HSC) | 2021 – 2022
-
-*Mahatma Junior College, New Panvel*
-
-### Secondary School Certificate (SSC) | 2020
-
-*St. Joseph's High School, New Panvel*
+</td>
+</tr>
+</table>
 
 ---
 
-<h2 align="center">KEY STRENGTHS</h2>
+<h2 align="center">🎓 EDUCATION</h2>
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**Bachelor's Degree in Software Development**
+
+2023 – 2025
+
+Tata Institute of Social Sciences (TISS), Deonar
+
+</td>
+<td width="33%" valign="top">
+
+**Higher Secondary Certificate (HSC)**
+
+2021 – 2022
+
+Mahatma Junior College, New Panvel
+
+</td>
+<td width="33%" valign="top">
+
+**Secondary School Certificate (SSC)**
+
+2020
+
+St. Joseph's High School, New Panvel
+
+</td>
+</tr>
+</table>
+
+---
+
+<h2 align="center">⭐ KEY STRENGTHS</h2>
 
 <div align="center">
 
-Collaborative Team Player &nbsp; | &nbsp; Deadline-Oriented &nbsp; | &nbsp; Attention to Detail
-
-Self-Motivated &nbsp; | &nbsp; Creative Problem Solver
+Collaborative Team Player · Deadline-Oriented · Attention to Detail · Self-Motivated · Creative Problem Solver
 
 </div>
 
 ---
 
-<h2 align="center">LANGUAGES</h2>
+<h2 align="center">🌐 LANGUAGES</h2>
 
 <div align="center">
 
-🇬🇧 English (Professional Proficiency)
-
-🇮🇳 Hindi (Fluent)
-
-🇮🇳 Marathi (Native)
+| Language | Proficiency |
+|:---|:---|
+| English | Professional Proficiency |
+| Hindi | Fluent |
+| Marathi | Native |
 
 </div>
 
@@ -192,6 +224,6 @@ Self-Motivated &nbsp; | &nbsp; Creative Problem Solver
 
 <div align="center">
 
-**Thank you for visiting my profile!**
+### ✨ Thank You for Visiting My Profile! 💜
 
 </div>
