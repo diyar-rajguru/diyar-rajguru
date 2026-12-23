@@ -1,13 +1,13 @@
 
 <div align="center">
 
-# 👋 Hi there, I'm Diya Deepak Rajguru
+<h1>👋 Hi there, I'm Diya Deepak Rajguru</h1>
 
-### Junior Software & Web Developer | Software Development Graduate
+<h3>Junior Software & Web Developer | Software Development Graduate</h3>
 
-*Building responsive websites and database-driven applications.*
+<p><i>Building responsive websites and database-driven applications.</i></p>
 
-📍 Navi Mumbai, India
+<p>📍 Navi Mumbai, India</p>
 
 <a href="https://github.com/diyar-rajguru">
   <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
@@ -20,7 +20,7 @@
 
 ---
 
-### 👩‍💻 About Me
+<h3>👩‍💻 About Me</h3>
 
 I'm a Software Development graduate with hands-on experience in frontend and backend development through professional work and personal projects.
 
@@ -32,7 +32,7 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
 
 ---
 
-### 🧠 Tech Stack & Tools
+<h3>🧠 Tech Stack & Tools</h3>
 
 **💻 Programming Languages**
 
@@ -83,7 +83,7 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
 
 ---
 
-### 💼 Experience
+<h3>💼 Experience</h3>
 
 **Jr. Web Designer — Mesotek Technologies Private Limited**
 
@@ -105,7 +105,7 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
 
 ---
 
-### 🚀 Projects
+<h3>🚀 Projects</h3>
 
 **01. Gym Management System**
 
@@ -139,7 +139,7 @@ Android application for managing photos and albums.
 
 ---
 
-### 🎓 Education
+<h3>🎓 Education</h3>
 
 **Bachelor's Degree in Software Development**
 
@@ -158,23 +158,18 @@ St. Joseph's High School, New Panvel
 
 ---
 
-### 📊 GitHub Statistics
+<h3 align="center">📊 GitHub Statistics</h3>
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=diyar-rajguru&show_icons=true&theme=default&hide_border=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=diyar-rajguru&layout=compact&theme=default&hide_border=true" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=diyar-rajguru&theme=default&hide_border=true" />
-
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=diyar-rajguru&show_icons=true&theme=default&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=diyar-rajguru&layout=compact&theme=default&hide_border=true" />
+  <br/><br/>
+  <img src="https://streak-stats.demolab.com?user=diyar-rajguru&theme=default&hide_border=true" />
 </div>
 
 ---
 
-### 🤝 Let's Connect
+<h3>🤝 Let's Connect</h3>
 
 <p>
   <a href="mailto:diyarajguru6@gmail.com">
@@ -189,6 +184,6 @@ St. Joseph's High School, New Panvel
 
 <div align="center">
 
-✨ Learning, building and improving one project at a time.
+✨ *Learning, building and improving one project at a time.*
 
 </div>
