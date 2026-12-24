@@ -3,6 +3,9 @@
 </p>
 
 <h1 align="center">Hi there, I'm Diya Deepak Rajguru 👋</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=5&section=header" width="100%">
+</p>
 
 <h3 align="center">Junior Software & Web Developer | Software Development Graduate</h3>
 
