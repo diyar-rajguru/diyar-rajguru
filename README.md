@@ -217,12 +217,6 @@ St. Joseph's High School, New Panvel <sub>2020</sub>
 ---
 
 
----
-
-
-
-
-
 <h2 align="center">📊 GITHUB STATISTICS</h2>
 <p align="center">A quick overview of my GitHub activity and contributions</p>
 
