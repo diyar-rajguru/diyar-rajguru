@@ -199,26 +199,17 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
 
 ### 🎓 Bachelor's Degree in Software Development
 
-**Tata Institute of Social Sciences (TISS), Deonar**
-
-<sub>📅 2023 – 2025</sub>
-
+**Tata Institute of Social Sciences (TISS), Deonar** <sub>📅 2023 – 2025</sub>
 ---
 
 ### 🏫 Higher Secondary Certificate (HSC)
 
-**Mahatma Junior College, New Panvel**
-
-<sub>📅 2021 – 2022</sub>
-
+**Mahatma Junior College, New Panvel** <sub>📅 2021 – 2022</sub>
 ---
 
 ### 📘 Secondary School Certificate (SSC)
 
-**St. Joseph's High School, New Panvel**
-
-<sub>📅 2020</sub>
-
+**St. Joseph's High School, New Panvel** <sub>📅 2020</sub>
 ---
 
 
