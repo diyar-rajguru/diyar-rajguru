@@ -20,6 +20,9 @@
 </p>
 
 ## 👩‍💻 About Me
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
+</p>
 
 I'm a Software Development graduate with hands-on experience in frontend and backend development through professional work and personal projects.
 
