@@ -131,7 +131,9 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
 - Built dependent AJAX-driven forms.
 - Implemented login functionality and an admin dashboard using Blade templates.
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
+</p>
 
 ### 📝 CRUD Registration System
 
@@ -147,7 +149,9 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
 - Integrated MySQL for data storage and retrieval.
 - Implemented client-side validation.
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
+</p>
 
 ### 🛒 E-Commerce Website
 
@@ -161,7 +165,9 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
 - Developed a responsive e-commerce website.
 - Implemented product listings, category filtering and shopping cart functionality.
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
+</p>
 
 ### 🍽️ Restaurant POS Landing Page
 
@@ -177,7 +183,9 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
 - Integrated APIs for customer demo and inquiry submissions.
 - Added testimonials, FAQ and contact sections.
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
+</p>
 
 ### 📱 Photo Gallery App
 
@@ -189,7 +197,9 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
 - Built an Android application to organize photos into albums.
 - Implemented basic file handling and UI components.
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
+</p>
 
 
 ---
@@ -203,19 +213,25 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
 
 Tata Institute of Social Sciences (TISS), Deonar <sub>2023 – 2025</sub>
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
+</p>
 
 ### 📚 Higher Secondary Certificate (HSC)
 
 Mahatma Junior College, New Panvel <sub>2021 – 2022</sub>
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
+</p>
 
 ### 📘 Secondary School Certificate (SSC)
 
 St. Joseph's High School, New Panvel <sub>2020</sub>
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
+</p>
 
 ---
 
