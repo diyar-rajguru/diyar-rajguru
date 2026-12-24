@@ -4,11 +4,7 @@
 
 
 <div align="center">
-
-# Hi there, I'm Diya Deepak Rajguru 👋
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=3&section=header" width="100%" alt="">
-
+  <h1 style="border-bottom: none;">Hi there, I'm Diya Deepak Rajguru 👋</h1>
 </div>
 
 
