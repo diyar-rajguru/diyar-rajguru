@@ -2,9 +2,9 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:191970,50:6A5ACD,100:B983FF&height=180&section=header&animation=fadeIn" width="100%">
 </p>
 
-<h1 align="center">Hi there, I'm Diya Deepak Rajguru 👋</h1>
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=5&section=header" width="100%">
+
+<p align="center" <h1 align="center">Hi there, I'm Diya Deepak Rajguru 👋</h1>>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=3&section=header" width="100%">
 </p>
 
 <h3 align="center">Junior Software & Web Developer | Software Development Graduate</h3>
