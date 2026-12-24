@@ -106,40 +106,94 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
 
 ---
 
-## 🚀 Featured Projects
 
-### 🏋️ Gym Management System
-**Technologies:** Laravel, PHP, MySQL, HTML, CSS, JavaScript
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
+<p align="center">A selection of my personal development projects</p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🏋️ Gym Management System</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
+</p>
 
 - Developed a system to manage memberships, members, trainers, bookings and payments.
 - Built dependent AJAX-driven forms.
 - Implemented login functionality and an admin dashboard using Blade templates.
 
-### 📝 CRUD Registration System
-**Technologies:** HTML, CSS, JavaScript, PHP, MySQL
+</td>
+<td width="50%" valign="top">
+
+<h3>📝 CRUD Registration System</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
+</p>
 
 - Built a registration system with Create, Read, Update, Delete and Restore functionality.
 - Integrated MySQL for data storage and retrieval.
 - Implemented client-side validation.
 
-### 🛒 E-Commerce Website
-**Technologies:** HTML, CSS, JavaScript, Vite
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🛒 E-Commerce Website</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white">
+</p>
 
 - Developed a responsive e-commerce website.
 - Implemented product listings, category filtering and shopping cart functionality.
 
-### 🍽️ Restaurant POS Landing Page
-**Technologies:** HTML, CSS, JavaScript, Bootstrap, PHP, API
+</td>
+<td width="50%" valign="top">
+
+<h3>🍽️ Restaurant POS Landing Page</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white">
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white">
+</p>
 
 - Developed a responsive restaurant POS landing page.
 - Integrated APIs for customer demo and inquiry submissions.
 - Added testimonials, FAQ and contact sections.
 
-### 📱 Photo Gallery App
-**Technologies:** Java, Android Studio
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+<h3>📱 Photo Gallery App</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
+  <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white">
+</p>
 
 - Built an Android application to organize photos into albums.
 - Implemented basic file handling and UI components.
+
+</td>
+</tr>
+</table>
 
 ---
 
