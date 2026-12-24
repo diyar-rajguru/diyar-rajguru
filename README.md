@@ -240,7 +240,9 @@ St. Joseph's High School, New Panvel <sub>2020</sub>
   <img src="https://streak-stats.demolab.com?user=diyar-rajguru&theme=tokyonight&hide_border=true" width="290" height="180" alt="GitHub Streak">
 </p>
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
+</p>
 
 
 
