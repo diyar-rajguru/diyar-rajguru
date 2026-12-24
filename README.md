@@ -62,18 +62,22 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
   <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio">
 </p>
 
+### 🧩 Other Technical Skills
 <p>
   <img src="https://img.shields.io/badge/Responsive%20Web%20Design-6C63FF?style=for-the-badge" alt="Responsive Web Design">
   <img src="https://img.shields.io/badge/MVC%20Architecture-9B59B6?style=for-the-badge" alt="MVC Architecture">
   <img src="https://img.shields.io/badge/CRUD%20Operations-3498DB?style=for-the-badge" alt="CRUD Operations">
+</p>
+
+### 📈 SEO Skills
+<p>
   <img src="https://img.shields.io/badge/On--Page%20SEO-2ECC71?style=for-the-badge" alt="On-Page SEO">
   <img src="https://img.shields.io/badge/Website%20Optimization-16A085?style=for-the-badge" alt="Website Optimization">
   <img src="https://img.shields.io/badge/Google%20Search%20Console-4285F4?style=for-the-badge&logo=googlesearchconsole&logoColor=white" alt="Google Search Console">
   <img src="https://img.shields.io/badge/Google%20Keyword%20Planner-4285F4?style=for-the-badge&logo=googleads&logoColor=white" alt="Google Keyword Planner">
 </p>
 
-📚 **Currently Learning:**
-
+### 📚 Currently Learning
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
 </p>
