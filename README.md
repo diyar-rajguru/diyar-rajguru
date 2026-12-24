@@ -15,7 +15,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=B983FF&center=true&vCenter=true&width=550&lines=Junior+Software+%26+Web+Developer;PHP+%7C+Laravel+%7C+MySQL;Frontend+%26+Backend+Development;Always+Learning+and+Growing" alt="Typing SVG">
 </p>
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
+</p>
 
 ## 👩‍💻 About Me
 
@@ -32,6 +34,10 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
 </p>
 
 ## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
+</p>
 
 ### Programming Languages
 
@@ -92,6 +98,10 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
 
 ## 💼 Professional Experience
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
+</p>
+
 ### Jr. Web Designer — Mesotek Technologies Private Limited
 
 📅 October 2026 – November 2026 | Vashi, Navi Mumbai
@@ -119,7 +129,9 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
 <h2 align="center">🚀 FEATURED PROJECTS</h2>
 <p align="center">A selection of my personal development projects</p>
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
+</p>
 
 ### 🏋️ Gym Management System
 
@@ -201,9 +213,11 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
 </p>
 
-
-
 <h2 align="center">🎓 EDUCATION</h2>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
+</p>
 
 
 ### 🎓 Bachelor's Degree in Software Development
@@ -230,6 +244,11 @@ St. Joseph's High School, New Panvel <sub>2020</sub>
 
 
 <h2 align="center">📊 GITHUB STATISTICS</h2>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
+</p>
+
 <p align="center">A quick overview of my GitHub activity and contributions</p>
 
 <p align="center">
@@ -240,10 +259,6 @@ St. Joseph's High School, New Panvel <sub>2020</sub>
   <img src="https://streak-stats.demolab.com?user=diyar-rajguru&theme=tokyonight&hide_border=true" width="290" height="180" alt="GitHub Streak">
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
-</p>
-
 
 
 <p align="center">
@@ -251,6 +266,10 @@ St. Joseph's High School, New Panvel <sub>2020</sub>
 </p>
 
 ## 🤝 Let's Connect
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
+</p>
 
 <p align="center">
   <a href="mailto:diyarajguru6@gmail.com">
