@@ -1,6 +1,7 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:191970,50:6A5ACD,100:B983FF&height=180&section=header&animation=fadeIn" width="100%">
 </p>
+
 <h1 align="center">Hi there, I'm Diya Deepak Rajguru 👋</h1>
 
 <h3 align="center">Junior Software & Web Developer | Software Development Graduate</h3>
@@ -15,14 +16,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=B983FF&center=true&vCenter=true&width=550&lines=Junior+Software+%26+Web+Developer;PHP+%7C+Laravel+%7C+MySQL;Frontend+%26+Backend+Development;Always+Learning+and+Growing" alt="Typing SVG">
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
-</p>
+---
 
 ## 👩‍💻 About Me
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
-</p>
 
 I'm a Software Development graduate with hands-on experience in frontend and backend development through professional work and personal projects.
 
@@ -32,15 +28,9 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
 - 🔍 Have worked on website optimization and on-page SEO.
 - 🚀 Continuously learning and improving my development skills.
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
-</p>
+---
 
 ## 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
-</p>
 
 ### Programming Languages
 
@@ -95,15 +85,9 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
-</p>
+---
 
 ## 💼 Professional Experience
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
-</p>
 
 ### Jr. Web Designer — Mesotek Technologies Private Limited
 
@@ -123,18 +107,14 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
 - Performed debugging, troubleshooting and manual functional testing.
 - Used Git, Git Bash and GitHub for version control.
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
-</p>
+---
 
 
 
 <h2 align="center">🚀 FEATURED PROJECTS</h2>
 <p align="center">A selection of my personal development projects</p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
-</p>
+---
 
 ### 🏋️ Gym Management System
 
@@ -212,15 +192,11 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
 ---
 
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
-</p>
+---
+
+
 
 <h2 align="center">🎓 EDUCATION</h2>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
-</p>
 
 
 ### 🎓 Bachelor's Degree in Software Development
@@ -241,17 +217,10 @@ St. Joseph's High School, New Panvel <sub>2020</sub>
 
 ---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
-</p>
+---
 
 
 <h2 align="center">📊 GITHUB STATISTICS</h2>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
-</p>
-
 <p align="center">A quick overview of my GitHub activity and contributions</p>
 
 <p align="center">
@@ -262,17 +231,13 @@ St. Joseph's High School, New Panvel <sub>2020</sub>
   <img src="https://streak-stats.demolab.com?user=diyar-rajguru&theme=tokyonight&hide_border=true" width="290" height="180" alt="GitHub Streak">
 </p>
 
+---
 
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
-</p>
+
+---
 
 ## 🤝 Let's Connect
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
-</p>
 
 <p align="center">
   <a href="mailto:diyarajguru6@gmail.com">
@@ -283,9 +248,7 @@ St. Joseph's High School, New Panvel <sub>2020</sub>
   </a>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6A5ACD,100:B983FF&height=3&section=header" width="100%">
-</p>
+---
 
 <p align="center">
   ✨ Learning, building and improving one project at a time.
