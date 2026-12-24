@@ -208,20 +208,18 @@ St. Joseph's High School, New Panvel | 2020
 ---
 
 
+
 <h2 align="center">📊 GITHUB STATISTICS</h2>
 <p align="center">A quick overview of my GitHub activity and contributions</p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=diyar-rajguru&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" height="170" alt="GitHub Statistics">
+  <img src="https://github-readme-stats.vercel.app/api?username=diyar-rajguru&show_icons=true&theme=tokyonight&hide_border=true" height="160" alt="GitHub Stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=diyar-rajguru&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="Top Languages">
+  <img src="https://streak-stats.demolab.com?user=diyar-rajguru&theme=tokyonight&hide_border=true" height="160" alt="GitHub Streak">
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=diyar-rajguru&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" height="150" alt="Most Used Languages">
-</p>
+---
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=diyar-rajguru&theme=tokyonight&hide_border=true&border_radius=12" height="170" alt="GitHub Contribution Streak">
-</p>
 
 ---
 
