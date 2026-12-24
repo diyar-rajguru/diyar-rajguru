@@ -1,21 +1,21 @@
 
-<h1 align="center">Hi there, I'm Diya Deepak Rajguru 👋</h1>
+<div align="center">
 
-<h3 align="center">Junior Software & Web Developer | Software Development Graduate</h3>
+# Hi there, I'm Diya Deepak Rajguru 👋
 
-<p align="center">
-  Building responsive websites and database-driven applications.
-  <br>
-  📍 Navi Mumbai, India
-</p>
+### Junior Software & Web Developer | Software Development Graduate
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=B983FF&center=true&vCenter=true&width=550&lines=Junior+Software+%26+Web+Developer;PHP+%7C+Laravel+%7C+MySQL;Frontend+%26+Backend+Development;Always+Learning+and+Growing" alt="Typing SVG">
-</p>
+Building responsive websites and database-driven applications.
+
+📍 Navi Mumbai, India
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=B983FF&center=true&vCenter=true&width=550&lines=Junior+Software+%26+Web+Developer;PHP+%7C+Laravel+%7C+MySQL;Frontend+%26+Backend+Development;Always+Learning+and+Growing" alt="Typing SVG">
+
+</div>
 
 ---
 
-## 👩‍💻 About Me
+<h2 align="center">👩‍💻 ABOUT ME</h2>
 
 I'm a Software Development graduate with hands-on experience in frontend and backend development through professional work and personal projects.
 
@@ -27,9 +27,9 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
 
 ---
 
-## 🛠️ Tech Stack
+<h2 align="center">🛠️ TECH STACK</h2>
 
-### Programming Languages
+### 💻 Programming Languages
 
 <p>
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
@@ -38,7 +38,7 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
 </p>
 
-### Frontend Development
+### 🎨 Frontend Development
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
@@ -46,14 +46,14 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
 </p>
 
-### Backend & Database
+### ⚙️ Backend & Database
 
 <p>
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
 </p>
 
-### Tools
+### 🔧 Tools
 
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
@@ -63,6 +63,7 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
 </p>
 
 ### 🧩 Other Technical Skills
+
 <p>
   <img src="https://img.shields.io/badge/Responsive%20Web%20Design-6C63FF?style=for-the-badge" alt="Responsive Web Design">
   <img src="https://img.shields.io/badge/MVC%20Architecture-9B59B6?style=for-the-badge" alt="MVC Architecture">
@@ -70,6 +71,7 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
 </p>
 
 ### 📈 SEO Skills
+
 <p>
   <img src="https://img.shields.io/badge/On--Page%20SEO-2ECC71?style=for-the-badge" alt="On-Page SEO">
   <img src="https://img.shields.io/badge/Website%20Optimization-16A085?style=for-the-badge" alt="Website Optimization">
@@ -78,25 +80,28 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
 </p>
 
 ### 📚 Currently Learning
+
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
 </p>
 
 ---
 
-## 💼 Professional Experience
+<h2 align="center">💼 PROFESSIONAL EXPERIENCE</h2>
 
-### Jr. Web Designer — Mesotek Technologies Private Limited
+### 💻 Jr. Web Designer — Mesotek Technologies Private Limited
 
-📅 October 2026 – November 2026 | Vashi, Navi Mumbai
+<sub>📅 October 2026 – November 2026 | Vashi, Navi Mumbai</sub>
 
 - Worked on live client projects involving web design, frontend development and SEO.
 - Built and maintained responsive web pages using HTML, CSS and JavaScript.
 - Applied on-page SEO improvements to support search visibility and website performance.
 
-### Jr. Programmer (Intern) — Extraaaz Solutions Pvt. Ltd.
+---
 
-📅 May 2026 – October 2026 | Ghansoli, Navi Mumbai
+### 👩‍💻 Jr. Programmer (Intern) — Extraaaz Solutions Pvt. Ltd.
+
+<sub>📅 May 2026 – October 2026 | Ghansoli, Navi Mumbai</sub>
 
 - Worked on frontend and backend development using PHP, Laravel, HTML, CSS and JavaScript.
 - Contributed to internal CRM modules and database-driven functionality.
@@ -105,8 +110,6 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
 - Used Git, Git Bash and GitHub for version control.
 
 ---
-
-
 
 <h2 align="center">🚀 FEATURED PROJECTS</h2>
 <p align="center">A selection of my personal development projects</p>
@@ -188,13 +191,7 @@ I'm a Software Development graduate with hands-on experience in frontend and bac
 
 ---
 
-
----
-
-
-
 <h2 align="center">🎓 EDUCATION</h2>
-
 
 ### 🎓 Bachelor's Degree in Software Development
 
@@ -214,10 +211,8 @@ St. Joseph's High School, New Panvel <sub>2020</sub>
 
 ---
 
----
-
-
 <h2 align="center">📊 GITHUB STATISTICS</h2>
+
 <p align="center">A quick overview of my GitHub activity and contributions</p>
 
 <p align="center">
@@ -230,11 +225,7 @@ St. Joseph's High School, New Panvel <sub>2020</sub>
 
 ---
 
-
-
----
-
-## 🤝 Let's Connect
+<h2 align="center">🤝 LET'S CONNECT</h2>
 
 <p align="center">
   <a href="mailto:diyarajguru6@gmail.com">
