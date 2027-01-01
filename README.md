@@ -240,15 +240,20 @@ St. Joseph's High School, New Panvel <sub>2020</sub>
 ---
 
 
-<h2 align="center">📊 GITHUB STATISTICS</h2>
-<p align="center">A quick overview of my GitHub activity and contributions</p>
+<p align="center">
+  <strong>📊 GITHUB STATISTICS</strong>
+</p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=diyar-rajguru&show_icons=true&theme=tokyonight&hide_border=true" width="290" height="180" alt="GitHub Stats">
+  A quick overview of my GitHub activity and contributions
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=diyar-rajguru&show_icons=true&theme=tokyonight&hide_border=true" width="290" alt="GitHub Stats">
   &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=diyar-rajguru&layout=compact&theme=tokyonight&hide_border=true" width="290" height="180" alt="Top Languages">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=diyar-rajguru&layout=compact&theme=tokyonight&hide_border=true" width="290" alt="Top Languages">
   &nbsp;&nbsp;
-  <img src="https://streak-stats.demolab.com?user=diyar-rajguru&theme=tokyonight&hide_border=true" width="290" height="180" alt="GitHub Streak">
+  <img src="https://streak-stats.demolab.com?user=diyar-rajguru&theme=tokyonight&hide_border=true" width="290" alt="GitHub Streak">
 </p>
 
 ---
