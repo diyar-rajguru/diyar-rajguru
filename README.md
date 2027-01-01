@@ -249,9 +249,9 @@ St. Joseph's High School, New Panvel <sub>2020</sub>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=diyar-rajguru&show_icons=true&theme=tokyonight&hide_border=true" width="290" alt="GitHub Stats">
+  <img src="./profile/stats.svg" width="290" alt="GitHub Stats">
   &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=diyar-rajguru&layout=compact&theme=tokyonight&hide_border=true" width="290" alt="Top Languages">
+  <img src="./profile/top-langs.svg" width="290" alt="Top Languages">
   &nbsp;&nbsp;
   <img src="https://streak-stats.demolab.com?user=diyar-rajguru&theme=tokyonight&hide_border=true" width="290" alt="GitHub Streak">
 </p>
